@@ -11,9 +11,6 @@ export const navItems: INavData[] = [
     attributes: { roles: ['SUPER_ADMIN'] }
   },
 
-  // ============================================
-  // ORGANIZATION ADMIN MENU
-  // ============================================
   {
     name: 'Org Admin Dashboard',
     url: '/orgadmin-dashboard',
